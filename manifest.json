@@ -1,0 +1,27 @@
+{
+    "manifest_version": 3,
+    "name": "AniList-Player",
+    "version": "1.0",
+    "description": "AniList-Player",
+    "permissions": ["storage"],
+    "icons": {
+        "16": "i/Icon/Icon16.png",
+        "48": "i/Icon/Icon48.png",
+        "128": "i/Icon/Icon128.png"
+    },
+    "action": {
+        "default_icon": {
+            "16": "i/Icon/Icon16.png",
+            "48": "i/Icon/Icon48.png",
+            "128": "i/Icon/Icon128.png"
+        },
+        "default_popup": "app/Popup/Popup.html"
+    },
+    "host_permissions": ["https://anilist.co/*"],
+    "content_scripts": [
+        {
+            "matches": ["https://anilist.co/*"],
+            "js": ["dist/Main.js"]
+        }
+    ]
+}
